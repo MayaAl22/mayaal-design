@@ -394,6 +394,10 @@ footer > hr {
   height: 1.75rem;
 }
 
+.social-item:hover {
+  background-color: var(--color-link-hovered);
+}
+
 #legal {
   grid-area: legal;
   display: flex;
