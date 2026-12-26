@@ -401,6 +401,10 @@ footer > hr {
   gap: 0.75rem;
 }
 
+.legal-item {
+  text-decoration: none;
+}
+
 .legal-item:hover {
   background-color: var(--color-link-hovered);
 }
