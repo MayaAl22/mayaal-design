@@ -4,21 +4,20 @@ This repository holds the source for the website on [mayaal.design](https://maya
 
 ## Development
 
-This project uses the NodeJS based [Parcel](https://parceljs.org) build system.
-It requires a recent version of [NodeJS](https://nodejs.org).
+This project uses [Astro](https://astro.build/) with JavaScript.
+Use [Node.js](https://nodejs.org) 24 and npm, as in CI.
 
 ### Building
 
-The Parcel build system can build a production version of the website and also run a local development server.
+Run these commands from the repository root.
 
-Following commands must be run in the cloned local root of the repository.
+- `npm ci` installs the project dependencies.
+- `npm run dev` (or `npm run start`) starts the development server at [localhost:4321](http://localhost:4321).
+- `npm run build` generates the static site in `dist/`.
+- `npm run preview` serves the production build locally.
 
-First, install the necessary dependencies with `npm install`.
-The development server can be run with `npm run start`.
-It will serve a development version on [localhost](http://localhost:1234).
-
-To build the project for deployment, run `npm run build`.
-This will place the build artifacts in the `dist/` directory.
+Pages live in `src/pages/`. They use the shared layout in `src/layouts/` and the header and footer in `src/components/`.
+Global styles live in `src/styles/`, and static images and PDFs live in `public/images/` and `public/pdfs/`.
 
 ### Deployment
 

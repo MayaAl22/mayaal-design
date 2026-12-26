@@ -1,0 +1,23 @@
+---
+import Footer from "../components/Footer.astro";
+import Header from "../components/Header.astro";
+import "../styles/styles.css";
+
+const { title, activePage } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="/images/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="https://use.typekit.net/uwr2gvc.css" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <Header activePage={activePage} />
+    <slot />
+    <Footer />
+  </body>
+</html>

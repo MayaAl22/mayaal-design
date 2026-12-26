@@ -1,0 +1,43 @@
+---
+const { activePage } = Astro.props;
+const links = [
+  { page: "index", label: "Home", href: "/" },
+  { page: "work", label: "Work", href: "/work.html" },
+  { page: "about", label: "About", href: "/about.html" },
+];
+
+const currentPath = Astro.url.pathname.replace(/\.html$/, "").replace(/\/$/, "");
+---
+
+<header>
+  <div id="logo-title-container">
+    <img id="logo" src="/images/logo.svg" alt="Mayaal.Design logo" />
+    <h1 id="title">Mayaal.Design</h1>
+  </div>
+  <button
+    id="menu-button"
+    type="button"
+    aria-label="Open menu"
+    aria-expanded="false"
+    aria-controls="site-navigation"
+  ></button>
+  <nav id="site-navigation">
+    <ul>
+      {links.map(({ page, label, href }) => (
+        <li>
+          <a
+            href={href}
+            id={activePage === page ? "active-page" : undefined}
+            aria-current={currentPath === (page === "index" ? "" : `/${page}`) ? "page" : undefined}
+          >{label}</a>
+        </li>
+      ))}
+      <li><a href="/pdfs/resume_maya_alroy.pdf" target="_blank">Resume</a></li>
+    </ul>
+  </nav>
+  <hr />
+</header>
+
+<script>
+  import "../scripts/menu.js";
+</script>
