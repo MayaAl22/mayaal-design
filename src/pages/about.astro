@@ -1,5 +1,8 @@
 ---
+import Footer from '../components/Footer.astro';
+
 import '../styles/styles.css';
+
 import { Image } from 'astro:assets';
 import logo from '../images/logo.svg';
 import about_portrait from '../images/sections/about/portrait.png';
@@ -11,9 +14,6 @@ import interdisciplinary_collaboration from '../images/sections/strengths/interd
 import patience from '../images/sections/strengths/patience.svg';
 import ux_gym_bonanza_studios from '../images/sections/achievements/ux_gym_bonanza_studios.png';
 import team_liftyz_innovate_48_product_design_hackathon from '../images/sections/achievements/team_liftyz_innovate_48_product_design_hackathon.png';
-import linkedin from '../images/socials/linkedin.svg';
-import instagram from '../images/socials/instagram.svg';
-import email from '../images/socials/email.svg';
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -110,26 +110,6 @@ import email from '../images/socials/email.svg';
         </ul>
       </div>
     </main>
-    <footer>
-      <hr>
-      <div id="social">
-        <a class="social-item" href="https://de.linkedin.com/in/maya-alroy" target="_blank">
-          <Image src={linkedin} alt="LinkedIn" />
-        </a>
-        <a class="social-item" href="https://www.instagram.com/mayaal.design/" target="_blank">
-          <Image src={instagram} alt="Instagram" />
-        </a>
-        <a class="social-item" href="mailto:maya@mayaal.design">
-          <Image src={email} alt="Email" />
-        </a>
-      </div>
-      <div id="legal">
-        <a class="legal-item" href="./imprint.html">Imprint</a>
-        <a class="legal-item" href="./privacy_policy.html">Privacy Policy</a>
-      </div>
-      <div id="copyright">
-        <a>&copy; 2025 by Maya Alroy</a>
-      </div>
-    </footer>
+    <Footer />
   </body>
 </html>

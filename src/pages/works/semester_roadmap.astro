@@ -1,10 +1,10 @@
 ---
+import Footer from '../../components/Footer.astro';
+
 import '../../styles/styles.css';
+
 import { Image } from 'astro:assets';
 import logo from '../../images/logo.svg';
-import linkedin from '../../images/socials/linkedin.svg';
-import instagram from '../../images/socials/instagram.svg';
-import email from '../../images/socials/email.svg';
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -35,26 +35,6 @@ import email from '../../images/socials/email.svg';
     <main id="main">
       <iframe src="/semester_roadmap_case_study.pdf" width="100%" height="600px" type="application/pdf" title="Semester roadmap case study"></iframe>
     </main>
-    <footer>
-      <hr>
-      <div id="social">
-        <a class="social-item" href="https://de.linkedin.com/in/maya-alroy" target="_blank">
-          <Image src={linkedin} alt="LinkedIn" />
-        </a>
-        <a class="social-item" href="https://www.instagram.com/mayaal.design/" target="_blank">
-          <Image src={instagram} alt="Instagram" />
-        </a>
-        <a class="social-item" href="mailto:maya@mayaal.design">
-          <Image src={email} alt="Email" />
-        </a>
-      </div>
-      <div id="legal">
-        <a class="legal-item" href="../imprint.html">Imprint</a>
-        <a class="legal-item" href="../privacy_policy.html">Privacy Policy</a>
-      </div>
-      <div id="copyright">
-        <a>&copy; 2025 by Maya Alroy</a>
-      </div>
-    </footer>
+    <Footer />
   </body>
 </html>
