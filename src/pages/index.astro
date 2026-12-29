@@ -1,17 +1,34 @@
+---
+import '../styles/styles.css';
+import { Image } from 'astro:assets';
+import logo from '../images/logo.svg';
+import location_pin from '../images/sections/about/location_pin.svg';
+import portrait from '../images/sections/about/portrait.png';
+import paly from '../images/sections/works/paly.png';
+import semester_roadmap from '../images/sections/works/semester_roadmap.png';
+import cross_disciplinary_thinking from '../images/sections/strengths/cross_disciplinary_thinking.svg';
+import ethical_approach from '../images/sections/strengths/ethical_approach.svg';
+import fast_learner from '../images/sections/strengths/fast_learner.svg';
+import inclusive_design_expertise from '../images/sections/strengths/inclusive_design_expertise.svg';
+import interdisciplinary_collaboration from '../images/sections/strengths/interdisciplinary_collaboration.svg';
+import patience from '../images/sections/strengths/patience.svg';
+import linkedin from '../images/socials/linkedin.svg';
+import instagram from '../images/socials/instagram.svg';
+import email from '../images/socials/email.svg';
+---
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="../stylesheets/styles.css" />
+    <link rel="icon" href={logo} type="image/svg+xml">
     <link rel="stylesheet" href="https://use.typekit.net/uwr2gvc.css" />
-    <script type="module" src="../scripts/scripts.js"></script>
+    <script src="../scripts/scripts.js"></script>
     <title>Mayaal.Design</title>
   </head>
   <body>
     <header>
       <div id="logo-title-container">
-        <img id="logo" src="../images/logo.svg" alt="Mayaal.Design logo">
+        <Image src={logo} id="logo" alt="Mayaal.Design logo" />
         <h1 id="title">Mayaal.Design</h1>
       </div>
       <nav>
@@ -19,7 +36,7 @@
           <li><a href="./index.html" id="active-page">Home</a></li>
           <li><a href="./work.html">Work</a></li>
           <li><a href="./about.html">About</a></li>
-          <li><a href="../pdfs/resume_maya_alroy.pdf" target="_blank">Resume</a></li>
+          <li><a href="/resume_maya_alroy.pdf" target="_blank">Resume</a></li>
         </ul>
       </nav>
       <button id="menu-button" role="button" aria-label="Open menu" onclick="toggleMenu();"></button>
@@ -30,16 +47,16 @@
         <h2 id="about-title">Hi, I&rsquo;m Maya!</h2>
         <p id="about-text">I specialize in UX, design systems, and accessibility, focusing on practical, inclusive solutions. My curiosity drives me to tackle complex challenges.</p>
         <div id="about-location">
-          <img id="about-location-icon" src="../images/sections/about/location_pin.svg" alt="Location pin">
+          <Image id="about-location-icon" src={location_pin} alt="Location pin" />
           <p id="about-location-text">Based in Berlin, Germany</p>
         </div>
-        <img id="about-portrait" src="../images/sections/about/portrait.png" alt="Maya dark hair, blue eyes with flowery shirt smiling">
+        <Image id="about-portrait" src={portrait} alt="Maya dark hair, blue eyes with flowery shirt smiling" />
       </div>
       <div class="section-container">
         <h2 class="title">Works</h2>
         <ul id="work-list">
           <li class="work-item">
-            <img class="icon" src="../images/sections/works/paly.png" alt="Paly app with with four screen mockups">
+            <Image class="icon" src={paly} alt="Paly app with with four screen mockups" />
             <h3 class="title">Paly</h3>
             <p class="role">Role: Product designer</p>
             <ul class="tag-list">
@@ -59,7 +76,7 @@
             </a>
           </li>
           <li class="work-item">
-            <img class="icon" src="../images/sections/works/semester_roadmap.png" alt="Semester Roadmap with two screen mockups">
+            <Image class="icon" src={semester_roadmap} alt="Semester Roadmap with two screen mockups" />
             <h3 class="title">Semester Roadmap</h3>
             <p class="role">Role: Researcher | Facilitator | Designer</p>
             <ul class="tag-list">
@@ -84,27 +101,27 @@
         <h2 class="title">Strengths</h2>
         <ul id="strength-list">
           <li class="strength-item">
-            <img class="icon" src="../images/sections/strengths/cross-disciplinary_thinking.svg" alt="Lightbulb in a circle with links">
+            <Image class="icon" src={cross_disciplinary_thinking} alt="Lightbulb in a circle with links" />
             <h3 class="title">Cross-disciplinary thinking</h3>
           </li>
           <li class="strength-item">
-            <img class="icon" src="../images/sections/strengths/ethical_approach.svg" alt="Scale">
+            <Image class="icon" src={ethical_approach} alt="Scale" />
             <h3 class="title">Ethical approach</h3>
           </li>
           <li class="strength-item">
-            <img class="icon" src="../images/sections/strengths/fast_learner.svg" alt="Brain in a clock in speed">
+            <Image class="icon" src={fast_learner} alt="Brain in a clock in speed" />
             <h3 class="title">Fast learner</h3>
           </li>
           <li class="strength-item">
-            <img class="icon" src="../images/sections/strengths/inclusive_design_expertise.svg" alt="Four hands hold a heart">
+            <Image class="icon" src={inclusive_design_expertise} alt="Four hands hold a heart" />
             <h3 class="title">Inclusive design expertise</h3>
           </li>
           <li class="strength-item">
-            <img class="icon" src="../images/sections/strengths/interdisciplinary_collaboration.svg" alt="Four holding hands">
+            <Image class="icon" src={interdisciplinary_collaboration} alt="Four holding hands" />
             <h3 class="title">Interdisciplinary collaboration</h3>
           </li>
           <li class="strength-item">
-            <img class="icon" src="../images/sections/strengths/patience.svg" alt="Head with sand clock">
+            <Image class="icon" src={patience} alt="Head with sand clock" />
             <h3 class="title">Patience</h3>
           </li>
         </ul>
@@ -117,13 +134,13 @@
       <hr>
       <div id="social">
         <a class="social-item" href="https://de.linkedin.com/in/maya-alroy" target="_blank">
-          <img src="../images/socials/linkedin.svg" alt="LinkedIn">
+          <Image src={linkedin} alt="LinkedIn" />
         </a>
         <a class="social-item" href="https://www.instagram.com/mayaal.design/" target="_blank">
-          <img src="../images/socials/instagram.svg" alt="Instagram">
+          <Image src={instagram} alt="Instagram" />
         </a>
         <a class="social-item" href="mailto:maya@mayaal.design">
-          <img  src="../images/socials/email.svg" alt="Email">
+          <Image  src={email} alt="Email" />
         </a>
       </div>
       <div id="legal">

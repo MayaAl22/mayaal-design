@@ -1,5 +1,5 @@
-import icon_menu_button_opening from 'url:../images/menu-button-opening.svg';
-import icon_menu_button_closing from 'url:../images/menu-button-closing.svg';
+import icon_menu_button_opening from '../images/menu-button-opening.svg?url';
+import icon_menu_button_closing from '../images/menu-button-closing.svg?url';
 
 const header_nav = document.querySelector('header > nav');
 

@@ -1,17 +1,26 @@
+---
+import '../styles/styles.css';
+import { Image } from 'astro:assets';
+import logo from '../images/logo.svg';
+import paly from '../images/sections/works/paly.png';
+import semester_roadmap from '../images/sections/works/semester_roadmap.png';
+import linkedin from '../images/socials/linkedin.svg';
+import instagram from '../images/socials/instagram.svg';
+import email from '../images/socials/email.svg';
+---
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="../stylesheets/styles.css" />
+    <link rel="icon" href={logo} type="image/svg+xml">
     <link rel="stylesheet" href="https://use.typekit.net/uwr2gvc.css" />
-    <script type="module" src="../scripts/scripts.js"></script>
+    <script src="../scripts/scripts.js"></script>
     <title>Mayaal.Design | Work</title>
   </head>
   <body>
     <header>
       <div id="logo-title-container">
-        <img id="logo" src="../images/logo.svg" alt="Mayaal.Design logo">
+        <Image id="logo" src={logo} alt="Mayaal.Design logo" />
         <h1 id="title">Mayaal.Design</h1>
       </div>
       <nav>
@@ -19,7 +28,7 @@
           <li><a href="./index.html">Home</a></li>
           <li><a href="./work.html" id="active-page">Work</a></li>
           <li><a href="./about.html">About</a></li>
-          <li><a href="../pdfs/resume_maya_alroy.pdf" target="_blank">Resume</a></li>
+          <li><a href="/resume_maya_alroy.pdf" target="_blank">Resume</a></li>
         </ul>
       </nav>
       <button id="menu-button" role="button" aria-label="Open menu" onclick="toggleMenu();"></button>
@@ -30,7 +39,7 @@
         <h2 class="title">Works</h2>
         <ul id="work-list">
           <li class="work-item">
-            <img class="icon" src="../images/sections/works/paly.png" alt="Paly app with with four screen mockups">
+            <Image class="icon" src={paly} alt="Paly app with with four screen mockups" />
             <h3 class="title">Paly</h3>
             <p class="role">Role: Product designer</p>
             <ul class="tag-list">
@@ -50,7 +59,7 @@
             </a>
           </li>
           <li class="work-item">
-            <img class="icon" src="../images/sections/works/semester_roadmap.png" alt="Semester Roadmap with two screen mockups">
+            <Image class="icon" src={semester_roadmap} alt="Semester Roadmap with two screen mockups" />
             <h3 class="title">Semester Roadmap</h3>
             <p class="role">Role: Researcher | Facilitator | Designer</p>
             <ul class="tag-list">
@@ -76,13 +85,13 @@
       <hr>
       <div id="social">
         <a class="social-item" href="https://de.linkedin.com/in/maya-alroy" target="_blank">
-          <img src="../images/socials/linkedin.svg" alt="LinkedIn">
+          <Image src={linkedin} alt="LinkedIn" />
         </a>
         <a class="social-item" href="https://www.instagram.com/mayaal.design/" target="_blank">
-          <img src="../images/socials/instagram.svg" alt="Instagram">
+          <Image src={instagram} alt="Instagram" />
         </a>
         <a class="social-item" href="mailto:maya@mayaal.design">
-          <img src="../images/socials/email.svg" alt="Email">
+          <Image src={email} alt="Email" />
         </a>
       </div>
       <div id="legal">
