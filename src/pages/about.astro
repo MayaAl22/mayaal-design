@@ -1,4 +1,5 @@
 ---
+import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
 import '../styles/styles.css';
@@ -21,26 +22,10 @@ import team_liftyz_innovate_48_product_design_hackathon from '../images/sections
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <link rel="icon" href={logo} type="image/svg+xml">
     <link rel="stylesheet" href="https://use.typekit.net/uwr2gvc.css" />
-    <script src="../scripts/scripts.js"></script>
     <title>Mayaal.Design | About</title>
   </head>
   <body>
-    <header>
-      <div id="logo-title-container">
-        <Image id="logo" src={logo} alt="Mayaal.Design logo" />
-        <h1 id="title">Mayaal.Design</h1>
-      </div>
-      <nav>
-        <ul>
-          <li><a href="./index.html">Home</a></li>
-          <li><a href="./work.html">Work</a></li>
-          <li><a href="./about.html" id="active-page">About</a></li>
-          <li><a href="/resume_maya_alroy.pdf" target="_blank">Resume</a></li>
-        </ul>
-      </nav>
-      <button id="menu-button" role="button" aria-label="Open menu" onclick="toggleMenu();"></button>
-      <hr>
-    </header>
+    <Header />
     <main id="main">
       <div id="about-container-left-aligned">
         <Image id="about-portrait" src={about_portrait} alt="Maya dark hair, blue eyes with flowery shirt smiling" />

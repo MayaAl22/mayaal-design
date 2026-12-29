@@ -1,0 +1,38 @@
+---
+import '../styles/header.css';
+
+import { Image } from 'astro:assets';
+import logo from '../images/logo.svg';
+
+const links = [
+  { href: '/index.html', label: 'Home' },
+  { href: '/work.html', label: 'Work' },
+  { href: '/about.html', label: 'About' },
+];
+const current = Astro.url.pathname;
+
+const isActive = (href) => {
+  return current === href || (href === '/work.html') && current.startsWith('/works/');
+};
+---
+    <header>
+      <script src="../scripts/menu.js"></script>
+      <div id="logo-title-container">
+        <Image src={logo} id="logo" alt="Mayaal.Design logo" />
+        <h1 id="title">Mayaal.Design</h1>
+      </div>
+      <nav>
+        <ul>
+          {links.map(({ href, label }) => (
+            <li>
+              <a href={href} id={isActive(href) ? 'active-page' : undefined}>
+                {label}
+              </a>
+            </li>
+          ))}
+          <li><a href="/resume_maya_alroy.pdf" target="_blank">Resume</a></li>
+        </ul>
+      </nav>
+      <button id="menu-button" role="button" aria-label="Open menu" onclick="toggleMenu();"></button>
+      <hr>
+    </header>

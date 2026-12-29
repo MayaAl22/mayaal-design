@@ -1,4 +1,5 @@
 ---
+import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
 import '../styles/styles.css';
@@ -22,26 +23,10 @@ import patience from '../images/sections/strengths/patience.svg';
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <link rel="icon" href={logo} type="image/svg+xml">
     <link rel="stylesheet" href="https://use.typekit.net/uwr2gvc.css" />
-    <script src="../scripts/scripts.js"></script>
     <title>Mayaal.Design</title>
   </head>
   <body>
-    <header>
-      <div id="logo-title-container">
-        <Image src={logo} id="logo" alt="Mayaal.Design logo" />
-        <h1 id="title">Mayaal.Design</h1>
-      </div>
-      <nav>
-        <ul>
-          <li><a href="./index.html" id="active-page">Home</a></li>
-          <li><a href="./work.html">Work</a></li>
-          <li><a href="./about.html">About</a></li>
-          <li><a href="/resume_maya_alroy.pdf" target="_blank">Resume</a></li>
-        </ul>
-      </nav>
-      <button id="menu-button" role="button" aria-label="Open menu" onclick="toggleMenu();"></button>
-      <hr>
-    </header>
+    <Header />
     <main>
       <div id="about-container-right-aligned">
         <h2 id="about-title">Hi, I&rsquo;m Maya!</h2>
@@ -71,7 +56,7 @@ import patience from '../images/sections/strengths/patience.svg';
               </li>
             </ul>
             <p class="text">Paly helps users adopt a sustainable lifestyle through outfit-building, donation options, and sustainability education.</p>
-            <a href="./works/paly.html">
+            <a href="./work/paly.html">
               <button role="button">See this project</button>
             </a>
           </li>
@@ -91,7 +76,7 @@ import patience from '../images/sections/strengths/patience.svg';
               </li>
             </ul>
             <p class="text">I co-created a semester planning platform, gaining facilitation skills and experience in accessibility and inclusive design.</p>
-            <a href="./works/semester_roadmap.html">
+            <a href="./work/semester_roadmap.html">
               <button role="button">See this project</button>
             </a>
           </li>
