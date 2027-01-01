@@ -1,4 +1,4 @@
-footer {
+.footer {
   display: grid;
   grid-template-areas:
       "hr     hr"
@@ -9,51 +9,51 @@ footer {
   align-items: center;
 }
 
-footer > hr {
+.footer > hr {
   grid-area: hr;
   margin: 0;
   border: inset 0.063rem var(--color-divider);
 }
 
-#social {
+.social {
   grid-area: social;
   display: flex;
   flex-direction: row;
   gap: 0.75rem;
 }
-  
-.social-item {
+
+.socialItem {
   width: 1.75rem;
   height: 1.75rem;
 }
 
-.social-item:hover {
+.socialItem:hover {
   background-color: var(--color-link-hovered);
 }
 
-#legal {
+.legal {
   grid-area: legal;
   display: flex;
   flex-direction: row;
   gap: 0.75rem;
 }
 
-.legal-item {
+.legalItem {
   text-decoration: none;
 }
 
-.legal-item:hover {
+.legalItem:hover {
   background-color: var(--color-link-hovered);
 }
 
-#copyright {
+.copyright {
   grid-area: copyright;
   margin: 0;
   text-align: right;
 }
 
 @media (min-width: 1133px) {
-  footer {
+  .footer {
     display: grid;
     grid-template-areas:
       "hr     hr"
@@ -64,25 +64,25 @@ footer > hr {
     align-items: center;
   }
 
-  footer > hr {
+  .footer > hr {
     grid-area: hr;
     margin: 0;
     border: inset 0.063rem var(--color-divider);
   }
 
-  #social {
+  .social {
     grid-area: social;
     display: flex;
     flex-direction: row;
     gap: 0.75rem;
   }
-    
-  .social-item {
+
+  .socialItem {
     width: 1.75rem;
     height: 1.75rem;
   }
 
-  #legal {
+  .legal {
     grid-area: legal;
     display: flex;
     flex-direction: row;

@@ -1,29 +1,28 @@
 ---
-import '../styles/footer.css';
-
 import { Image } from 'astro:assets';
 import linkedin from '../images/socials/linkedin.svg';
 import instagram from '../images/socials/instagram.svg';
 import email from '../images/socials/email.svg';
+import styles from './Footer.module.css';
 ---
-<footer>
+<footer class={styles.footer}>
   <hr>
-  <div id="social">
-    <a class="social-item" href="https://de.linkedin.com/in/maya-alroy" target="_blank">
+  <div class={styles.social}>
+    <a class={styles.socialItem} href="https://de.linkedin.com/in/maya-alroy" target="_blank">
       <Image src={linkedin} alt="LinkedIn" />
     </a>
-    <a class="social-item" href="https://www.instagram.com/mayaal.design/" target="_blank">
+    <a class={styles.socialItem} href="https://www.instagram.com/mayaal.design/" target="_blank">
       <Image src={instagram} alt="Instagram" />
     </a>
-    <a class="social-item" href="mailto:maya@mayaal.design">
+    <a class={styles.socialItem} href="mailto:maya@mayaal.design">
       <Image src={email} alt="Email" />
     </a>
   </div>
-  <div id="legal">
-    <a class="legal-item" href="/imprint.html">Imprint</a>
-    <a class="legal-item" href="/privacy_policy.html">Privacy Policy</a>
+  <div class={styles.legal}>
+    <a class={styles.legalItem} href="/imprint.html">Imprint</a>
+    <a class={styles.legalItem} href="/privacy_policy.html">Privacy Policy</a>
   </div>
-  <div id="copyright">
+  <div class={styles.copyright}>
     <a>&copy; 2025 by Maya Alroy</a>
   </div>
 </footer>
