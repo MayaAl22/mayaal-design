@@ -1,35 +1,27 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+import '../styles/styles.css';
+
+import { Image } from 'astro:assets';
+import logo from '../images/logo.svg';
+---
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="../stylesheets/styles.css" />
+    <link rel="icon" href={logo} type="image/svg+xml">
     <link rel="stylesheet" href="https://use.typekit.net/uwr2gvc.css" />
-    <script type="module" src="../scripts/scripts.js"></script>
     <title>MayaAl.Design | Imprint</title>
   </head>
   <body>
-    <header>
-      <div id="logo-title-container">
-        <img id="logo" src="../images/logo.svg" alt="MayaAl.Design logo">
-        <h1 id="title">Mayaal.Design</h1>
-      </div>
-      <nav>
-        <ul>
-          <li><a href="./index.html">Home</a></li>
-          <li><a href="./work.html">Work</a></li>
-          <li><a href="./about.html">About</a></li>
-          <li><a href="../pdfs/resume_maya_alroy.pdf" target="_blank">Resume</a></li>
-        </ul>
-      </nav>
-      <button id="menu-button" role="button" aria-label="Open menu" onclick="toggleMenu();"></button>
-      <hr>
-    </header>
+    <Header />
     <main>
       <h2>Imprint</h2>
       <div class="imprint-section-container">
         <div>
-          <h3>Information according to §5 DDG</h3>
+          <h3>Information according to &sect;5 DDG</h3>
         </div>
         <div>
           <p>
@@ -77,25 +69,6 @@
         </div>
       </div>
     </main>
-    <footer>
-      <hr>
-      <div id="social">
-        <a class="social-item" href="https://de.linkedin.com/in/maya-alroy" target="_blank">
-          <img src="../images/socials/linkedin.svg" alt="LinkedIn">
-        </a>
-        <a class="social-item" href="https://www.instagram.com/mayaal.design/" target="_blank">
-          <img src="../images/socials/instagram.svg" alt="Instagram">
-        </a>
-        <a class="social-item" href="mailto:maya@mayaal.design">
-          <img src="../images/socials/email.svg" alt="Email">
-        </a>
-      </div>
-      <div id="legal">
-        <a class="legal-item" href="./imprint.html">Imprint</a>
-        <a class="legal-item" href="./privacy_policy.html">Privacy Policy</a>
-      </div>
-      <div id="copyright">
-        <a>&copy; 2025 by Maya Alroy</a>
-      </div>
-    </footer>
+    <Footer />
   </body>
+</html>

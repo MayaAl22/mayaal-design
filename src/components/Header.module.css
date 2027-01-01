@@ -1,0 +1,122 @@
+.header {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(auto, 1fr));
+  gap: 0.5rem;
+  margin: 1.5rem 1.5rem 1.5rem 1.75rem;
+}
+
+.logoTitleContainer {
+  grid-row: 1;
+  grid-column: 1 / 2;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  column-gap: 0.25rem;
+}
+
+.logo {
+  width: 1.691rem;
+  height: 1.691rem;
+}
+
+.title {
+  font-size: var(--font-size-site-title);
+  font-weight: var(--font-weight-regular-title);
+  letter-spacing: normal;
+}
+
+.header > nav {
+  grid-column: 1 / 5;
+  grid-row: 2;
+  margin: 0.5rem 0 0 0;
+}
+
+.header > nav > ul {
+  margin: 0;
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 2rem;
+  padding-inline-start: 0;
+}
+
+.header nav a {
+  font-size: var(--font-size-body-xl);
+  letter-spacing: var(--letter-spacing-1-percent);
+  text-decoration: none;
+}
+
+.header nav a:hover {
+  background-color: var(--color-link-hovered);
+}
+
+.header nav .activePage {
+  font-weight: var(--font-weight-semibold);
+  text-decoration: underline;
+  text-decoration-thickness: 0.125rem;
+  text-underline-offset: 0.31rem;
+}
+
+.header > hr {
+  grid-row: 3;
+  grid-column: 1 / 5;
+  margin: 0;
+  border: inset 0.063rem var(--color-divider);
+}
+
+@media (min-width: 1133px) {
+  .header {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(auto, 1fr));
+    gap: 1.5rem;
+    width: 1013px;
+    margin: 2.5rem auto 4rem auto;
+  }
+
+  .logoTitleContainer {
+    grid-row: 1;
+    grid-column: 1 / 2;
+    display: flex;
+    flex-direction: row;
+    column-gap: 0.5rem;
+  }
+
+  .logo {
+    width: 3.25rem;
+    height: 3.25rem;
+    grid-column: 1;
+  }
+
+  .title {
+    --font-size-site-title: 2.25rem;
+  }
+
+  .header > nav {
+    grid-row: 1;
+    grid-column: 8 / 13;
+    align-self: center;
+    margin: 0;
+  }
+
+  .header > nav > ul {
+    margin: 0;
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 2rem;
+    padding-inline-start: 0;
+  }
+
+  .header > nav > ul > li {
+    float: right;
+  }
+
+  .header > hr {
+    grid-row: 2;
+    grid-column: 1 / 13;
+    margin: 0;
+    border: inset 0.063rem var(--color-divider);
+  }
+}

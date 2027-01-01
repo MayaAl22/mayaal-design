@@ -1,0 +1,26 @@
+---
+import { Image } from 'astro:assets';
+import linkedin from '../images/socials/linkedin.svg';
+import instagram from '../images/socials/instagram.svg';
+import email from '../images/socials/email.svg';
+import styles from './Footer.module.css';
+---
+<footer class={styles.footer}>
+  <hr>
+  <div class={styles.social}>
+    <a class={styles.socialItem} href="https://de.linkedin.com/in/maya-alroy" target="_blank">
+      <Image src={linkedin} alt="LinkedIn" />
+    </a>
+    <a class={styles.socialItem} href="https://www.instagram.com/mayaal.design/" target="_blank">
+      <Image src={instagram} alt="Instagram" />
+    </a>
+    <a class={styles.socialItem} href="mailto:maya@mayaal.design">
+      <Image src={email} alt="Email" />
+    </a>
+  </div>
+  <div class={styles.legal}>
+    <a class={styles.legalItem} href="/imprint.html">Imprint</a>
+    <a class={styles.legalItem} href="/privacy_policy.html">Privacy Policy</a>
+  </div>
+  <p class={styles.copyright}>&copy; 2027 by Maya Alroy</p>
+</footer>

@@ -1,5 +1,5 @@
-.DS_Store
-.parcel-cache/
-node_modules/
 dist/
-
+node_modules/
+.astro/
+.env
+.DS_Store
