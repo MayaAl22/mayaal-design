@@ -25,19 +25,6 @@ header {
   letter-spacing: normal;
 }
 
-#menu-button {
-  grid-row: 1;
-  grid-column: 4 / 5;
-  width: 1.5rem;
-  height: 1.5rem;
-  align-self: center;
-  justify-self: flex-end;
-  background: url("../images/menu-button-opening.svg");
-  border: 0;
-  padding: 0;
-  border-radius: 0;
-}
-
 header > nav {
   grid-row: 1;
   grid-column: 1 / 5;
@@ -108,10 +95,6 @@ header > hr {
 
   #title {
     --font-size-site-title: 2.25rem;
-  }
-
-  #menu-button {
-    display: none;
   }
 
   header > nav {

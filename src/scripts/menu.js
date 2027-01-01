@@ -1,44 +1,19 @@
-import icon_menu_button_opening from '../images/menu-button-opening.svg?url';
-import icon_menu_button_closing from '../images/menu-button-closing.svg?url';
-
+const menu_button = document.querySelector('#menu-button');
 const header_nav = document.querySelector('header > nav');
+const desktop_menu = window.matchMedia('(min-width: 1133px)');
 
-window.onload = function() {
-  if (window.innerWidth < 1133) {
-    hideMenu();
-  }
-};
-
-window.addEventListener('resize',
-  () => {
-    if (window.innerWidth < 1133) {
-      hideMenu();
-    } else {
-      showMenu();
-    }
-  }
-);
-
-function hideMenu() {
-  const header_nav = document.querySelector('header > nav');
-  const menu_button = document.querySelector('#menu-button');
-  header_nav.style.display = 'none';
-  menu_button.style.background = `url('${icon_menu_button_opening}')`;
+function setMenuOpen(isOpen) {
+  header_nav.style.display = isOpen ? 'block' : 'none';
+  menu_button.setAttribute('aria-expanded', String(isOpen));
+  menu_button.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
 }
 
-function showMenu() {
-  const header_nav = document.querySelector('header > nav');
-  const menu_button = document.querySelector('#menu-button');
-  header_nav.style.display = 'block';
-  menu_button.style.background = `url('${icon_menu_button_closing}')`;
+function syncMenuToViewport() {
+  setMenuOpen(desktop_menu.matches);
 }
 
-window.toggleMenu = function () {
-  const header_nav = document.querySelector('header > nav');
-
-  if (header_nav.style.display === 'block') {
-    hideMenu();
-  } else {
-    showMenu();
-  }
-}
+syncMenuToViewport();
+window.addEventListener('resize', syncMenuToViewport);
+menu_button.addEventListener('click', () => {
+  setMenuOpen(menu_button.getAttribute('aria-expanded') === 'false');
+});

@@ -3,6 +3,7 @@ import '../styles/header.css';
 
 import { Image } from 'astro:assets';
 import logo from '../images/logo.svg';
+import MenuButton from './MenuButton.astro';
 
 const links = [
   { href: '/index.html', label: 'Home' },
@@ -16,7 +17,6 @@ const isActive = (href) => {
 };
 ---
     <header>
-      <script src="../scripts/menu.js"></script>
       <div id="logo-title-container">
         <Image src={logo} id="logo" alt="Mayaal.Design logo" />
         <h1 id="title">Mayaal.Design</h1>
@@ -33,6 +33,6 @@ const isActive = (href) => {
           <li><a href="/resume_maya_alroy.pdf" target="_blank">Resume</a></li>
         </ul>
       </nav>
-      <button id="menu-button" role="button" aria-label="Open menu" onclick="toggleMenu();"></button>
+      <MenuButton />
       <hr>
     </header>
